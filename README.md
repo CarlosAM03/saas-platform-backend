@@ -1,5 +1,14 @@
 # Plataforma SaaS - Backend
 
+## Estado vigente — PROSPECTOR Academic v1.0.0
+
+La entrega del 26 de noviembre integra Batch API v1 de Prospector Service, onboarding asistido mediante Brevo, gestión comercial de campañas y prospectos maestros, participaciones, seguimiento, revisión humana, exportación CSV/XLSX e incorporación transaccional con ACK y purga. ADMIN/OWNER operan sus propios lotes en un tenant autorizado; MEMBER no tiene acceso Batch. Los snapshots son volátiles en Service; PostgreSQL conserva información comercial y estados administrativos. El perfil académico usa Render y Supabase. Véanse [manifiesto congelado](ACADEMIC-RELEASE-v1.0.0.md) y [ADR de integración](Docs/ADRs/ADR-INT-BATCH-001.md).
+
+**Nota histórica:** el README anterior se conserva a continuación como referencia del Core previo a Batch. Sus declaraciones de integración pendiente, rutas legacy, flags y comandos de configuración no son autoridad del perfil final. Consultar código y contratos fijados por el manifiesto para operar la entrega.
+
+---
+
+
 Backend NestJS y PostgreSQL para gestionar usuarios, organizaciones, campañas y prospectos persistidos. El backend académico está desplegado con Docker en Render y utiliza PostgreSQL en Supabase; health/readiness y Swagger están publicados. DEV-ENV-001 añade un entorno local reproducible con Docker Compose. La integración Prospector continúa pendiente; el frontend Flutter y su integración no forman parte de este bloque.
 
 ## Alcance actual
